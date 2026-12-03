@@ -1,0 +1,97 @@
+/*style sheet for website*/
+
+@font-face{
+  font-family: 'Junction';
+  src: url(fonts/junction-regular-webfont.woff);
+  font-weight: regular;
+}
+
+body {
+
+      background-color: darkgray;
+      color: white;
+    }
+
+
+p, h1, h2, a{
+	font-family: Junction,sans-serif;
+	
+}
+
+p, ul, ol, td, footer {
+  color: white;
+  font-family: 'Junction', sans-serif;
+  font-size: 1em;
+  line-height: 1.4em;
+}
+
+ul {
+  list-style: none;  /* remove bullet points from the unordered list */
+  margin-left: 0;
+  padding-left: 0;
+  display: flex;
+  gap: 2%;
+
+}
+
+nav {
+	font-size: 1.5em;
+}
+
+a:link, a:visited {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: white;
+}
+
+.links:hover {
+  color: white;
+  background-color: darkblue;
+}
+
+a:active {
+  text-decoration: none;
+}
+
+
+footer {
+	text-align: center;
+  margin-top: 100px;
+  font-size: 1.5em;
+  line-height: 2.1em;
+}
+
+
+img {
+  width: auto;
+  height: 300px;
+  object-fit: cover;
+  
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+img.single {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+.logo {
+  width: 2em;
+  height: auto;
+  fill:white;
+}
+
+.logo:active {
+  fill: yellow;
+}
+
+.logo:hover {
+  background-color: black;
+}
